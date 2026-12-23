@@ -1,0 +1,26 @@
+{
+   "source" : {
+      "files" : {
+         "file:url:https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/city/mt_town_city092100.csv.zip" : {
+            "name" : "mt_town_city092100.csv.zip",
+            "sha256" : "e6bcc119db83b70e04aeaab766542778d583a523e4fee5a6e6c3263bda91011e"
+         },
+         "meta:dcat-us.json" : {
+            "sha256" : "5a87fe733d4b577d4f20a6d0e0563d6b67dccabd40fadf66dbcc9bac387636ac"
+         },
+         "meta:landing.html" : {
+            "sha256" : "0d46db2c58e9b2a1cdafe6f7c199ca944d3c094291c52e8bedf3cef8cb05802f"
+         },
+         "package" : {
+         }
+      },
+      "id" : "https://www.arcgis.com/home/item.html?id=0c1c795c85b04a8282db5a7b52f9302b",
+      "skip_other_files" : 1,
+      "source" : {
+         "type" : "single",
+         "url" : "https://dataset.address-br.digital.go.jp/api/feed/dcat-us/1.1.json"
+      },
+      "type" : "dcatus"
+   },
+   "type" : "packref"
+}
